@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Cyberpunk 2077 Save Manager
+Comment=Back up, store, clean and restore Cyberpunk 2077 saves, and move mods out to play without them
+Exec=cp2077-save-manager
+Icon=cp2077-save-manager
+StartupWMClass=cp2077-save-manager
+Categories=Game;Utility;
+Terminal=false
